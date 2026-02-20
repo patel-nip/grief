@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programa de Duelo - Método Renacer | Centro Transforma</title>
+    <meta name="description"
+        content="Proceso guiado en cinco etapas para atravesar el duelo. Un método profesional, estructurado y humano por Centro Transforma.">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            500: '#64748b',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        },
+                        accent: {
+                            DEFAULT: '#cda972', // Premium muted gold/sand
+                            hover: '#b59360'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .fade-in {
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-brand-50 text-brand-800 font-sans antialiased">
+
+    <nav class="fixed w-full bg-white/90 backdrop-blur-sm z-50 border-b border-brand-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="font-serif font-bold text-xl tracking-tight text-brand-900">
+                Centro Transforma
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="flex bg-brand-100 rounded-lg p-1 text-sm font-medium">
+                    <button onclick="setLang('es')" id="btn-es"
+                        class="px-3 py-1 rounded-md bg-white shadow-sm transition-all">ES</button>
+                    <button onclick="setLang('en')" id="btn-en"
+                        class="px-3 py-1 rounded-md text-brand-500 hover:text-brand-900 transition-all">EN</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="max-w-2xl">
+                <p class="text-accent font-semibold tracking-wide uppercase text-sm mb-4"
+                    data-es="Programa Online en Vivo" data-en="Live Online Program">Programa Online en Vivo</p>
+
+                <h1 class="text-4xl lg:text-5xl font-serif font-bold text-brand-900 leading-tight mb-6"
+                    data-es="Programa de Duelo<br/><span class='text-brand-500'>Método Renacer</span>"
+                    data-en="Grief Program<br/><span class='text-brand-500'>Rebirth Method</span>">
+                    Programa de Duelo<br /><span class="text-brand-500">Método Renacer</span>
+                </h1>
+
+                <p class="text-lg text-brand-500 mb-8 leading-relaxed"
+                    data-es="Un proceso guiado en cinco etapas para reconstruir tu vida con estructura, acompañamiento profesional y contención humana."
+                    data-en="A guided five-stage process to rebuild your life with structure, professional support, and human containment.">
+                    Un proceso guiado en cinco etapas para reconstruir tu vida con estructura, acompañamiento
+                    profesional y contención humana.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#"
+                        class="bg-brand-900 text-white px-8 py-4 rounded-lg font-medium text-center hover:bg-brand-800 transition shadow-lg flex items-center justify-center gap-2">
+                        <span data-es="Inscribirme ahora" data-en="Enroll now">Inscribirme ahora</span>
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                        </svg>
+                    </a>
+                    <a href="https://wa.me/9999999999" target="_blank"
+                        class="border border-brand-500 text-brand-800 px-8 py-4 rounded-lg font-medium text-center hover:bg-brand-100 transition flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5 text-green-600" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824z">
+                            </path>
+                        </svg>
+                        <span data-es="Hacer una consulta" data-en="Make an inquiry">Hacer una consulta</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="relative hidden lg:block">
+                <img src="ChatGPT Image Feb 21, 2026, 01_34_36 AM.png"
+                    data-img-es="ChatGPT Image Feb 21, 2026, 01_34_36 AM.png"
+                    data-img-en="ChatGPT Image Feb 21, 2026, 01_34_40 AM.png" alt="Programa de Duelo / Grief Program"
+                    class="aspect-square rounded-2xl object-cover shadow-2xl border border-brand-200 w-full h-auto" />
+
+                <div
+                    class="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-xl max-w-xs border border-brand-50">
+                    <p class="font-serif font-bold text-brand-900 text-lg mb-1" data-es="Estructura y Contención"
+                        data-en="Structure and Containment">Estructura y Contención</p>
+                    <p class="text-sm text-brand-500" data-es="Un espacio seguro guiado por profesionales."
+                        data-en="A safe space guided by professionals.">Un espacio seguro guiado por profesionales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-serif font-bold text-brand-900 mb-6" data-es="Entendemos el peso de tu pérdida"
+                data-en="We understand the weight of your loss">Entendemos el peso de tu pérdida</h2>
+            <p class="text-lg text-brand-500 mb-8 leading-relaxed"
+                data-es="El duelo puede sentirse abrumador, desordenado y solitario. Sentir que el mundo sigue mientras tu vida se ha detenido es natural. Sin embargo, no tienes que transitar este camino a ciegas. Existe un mapa."
+                data-en="Grief can feel overwhelming, messy, and lonely. Feeling like the world moves on while your life has stopped is natural. However, you don't have to navigate this path blindly. There is a map.">
+                El duelo puede sentirse abrumador, desordenado y solitario. Sentir que el mundo sigue mientras tu vida
+                se ha detenido es natural. Sin embargo, no tienes que transitar este camino a ciegas. Existe un mapa.
+            </p>
+        </div>
+    </section>
+
+    <section class="py-20 bg-brand-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-serif font-bold mb-4" data-es="El Método Renacer"
+                    data-en="The Rebirth Method">El Método Renacer</h2>
+                <p class="text-brand-100/70 max-w-2xl mx-auto text-lg"
+                    data-es="Un proceso claro y medible en 5 etapas diseñadas para brindar orden dentro del caos emocional."
+                    data-en="A clear, measurable 5-stage process designed to bring order within the emotional chaos.">
+                    Un proceso claro y medible en 5 etapas diseñadas para brindar orden dentro del caos emocional.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-5 gap-6">
+                <div
+                    class="bg-brand-800 p-6 rounded-xl border border-brand-500/30 hover:border-accent transition duration-300">
+                    <div class="text-accent font-serif text-4xl mb-4">01</div>
+                    <h3 class="font-bold text-xl mb-2" data-es="Aceptación" data-en="Acceptance">Aceptación</h3>
+                    <p class="text-brand-100/70 text-sm"
+                        data-es="Comprender la realidad de la pérdida desde un marco cognitivo seguro."
+                        data-en="Understanding the reality of the loss from a safe cognitive framework.">Comprender la
+                        realidad de la pérdida desde un marco cognitivo seguro.</p>
+                </div>
+                <div
+                    class="bg-brand-800 p-6 rounded-xl border border-brand-500/30 hover:border-accent transition duration-300">
+                    <div class="text-accent font-serif text-4xl mb-4">02</div>
+                    <h3 class="font-bold text-xl mb-2" data-es="Expresión" data-en="Expression">Expresión</h3>
+                    <p class="text-brand-100/70 text-sm"
+                        data-es="Canalización guiada del dolor sin desbordes dramáticos innecesarios."
+                        data-en="Guided channeling of pain without unnecessary dramatic overflows.">Canalización guiada
+                        del dolor sin desbordes dramáticos innecesarios.</p>
+                </div>
+                <div
+                    class="bg-brand-800 p-6 rounded-xl border border-brand-500/30 hover:border-accent transition duration-300">
+                    <div class="text-accent font-serif text-4xl mb-4">03</div>
+                    <h3 class="font-bold text-xl mb-2" data-es="Reorganización" data-en="Reorganization">Reorganización
+                    </h3>
+                    <p class="text-brand-100/70 text-sm"
+                        data-es="Ajustes prácticos y emocionales al nuevo entorno cotidiano."
+                        data-en="Practical and emotional adjustments to the new daily environment.">Ajustes prácticos y
+                        emocionales al nuevo entorno cotidiano.</p>
+                </div>
+                <div
+                    class="bg-brand-800 p-6 rounded-xl border border-brand-500/30 hover:border-accent transition duration-300">
+                    <div class="text-accent font-serif text-4xl mb-4">04</div>
+                    <h3 class="font-bold text-xl mb-2" data-es="Significado" data-en="Meaning">Significado</h3>
+                    <p class="text-brand-100/70 text-sm"
+                        data-es="Honrar la memoria integrando la experiencia de forma saludable."
+                        data-en="Honoring the memory by integrating the experience in a healthy way.">Honrar la memoria
+                        integrando la experiencia de forma saludable.</p>
+                </div>
+                <div
+                    class="bg-brand-800 p-6 rounded-xl border border-brand-500/30 hover:border-accent transition duration-300">
+                    <div class="text-accent font-serif text-4xl mb-4">05</div>
+                    <h3 class="font-bold text-xl mb-2" data-es="Renacer" data-en="Rebirth">Renacer</h3>
+                    <p class="text-brand-100/70 text-sm"
+                        data-es="Proyección hacia el futuro, recuperando el propósito vital."
+                        data-en="Projection into the future, recovering vital purpose.">Proyección hacia el futuro,
+                        recuperando el propósito vital.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-brand-50">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16">
+            <div>
+                <h2 class="text-3xl font-serif font-bold text-brand-900 mb-8"
+                    data-es="Por qué este programa es diferente" data-en="Why this program is different">Por qué este
+                    programa es diferente</h2>
+                <ul class="space-y-6">
+                    <li class="flex items-start gap-4">
+                        <svg class="w-6 h-6 text-accent shrink-0 mt-1" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <div>
+                            <h4 class="font-bold text-brand-900 text-lg" data-es="No es un grupo catártico"
+                                data-en="Not a cathartic group">No es un grupo catártico</h4>
+                            <p class="text-brand-500"
+                                data-es="Evitamos el desborde emocional sin rumbo. Trabajamos con objetivos claros por sesión."
+                                data-en="We avoid aimless emotional overflow. We work with clear objectives per session.">
+                                Evitamos el desborde emocional sin rumbo. Trabajamos con objetivos claros por sesión.
+                            </p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <svg class="w-6 h-6 text-accent shrink-0 mt-1" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <div>
+                            <h4 class="font-bold text-brand-900 text-lg" data-es="Estructura Profesional"
+                                data-en="Professional Structure">Estructura Profesional</h4>
+                            <p class="text-brand-500"
+                                data-es="Diseñado por especialistas en duelo, no es coaching motivacional ni frases hechas."
+                                data-en="Designed by grief specialists, not motivational coaching or clichés.">Diseñado
+                                por especialistas en duelo, no es coaching motivacional ni frases hechas.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <svg class="w-6 h-6 text-accent shrink-0 mt-1" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <div>
+                            <h4 class="font-bold text-brand-900 text-lg" data-es="Aplicabilidad Real"
+                                data-en="Real Applicability">Aplicabilidad Real</h4>
+                            <p class="text-brand-500"
+                                data-es="Te llevarás herramientas concretas para aplicar en tu día a día, recuperando el control progresivamente."
+                                data-en="You will take away concrete tools to apply in your day-to-day, progressively regaining control.">
+                                Te llevarás herramientas concretas para aplicar en tu día a día, recuperando el control
+                                progresivamente.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="bg-white p-8 lg:p-12 rounded-2xl shadow-sm border border-brand-100">
+                <h3 class="text-2xl font-serif font-bold text-brand-900 mb-6" data-es="¿Qué incluye el programa?"
+                    data-en="What does the program include?">¿Qué incluye el programa?</h3>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center gap-3 text-brand-800 font-medium">
+                        <div class="w-2 h-2 rounded-full bg-accent"></div>
+                        <span data-es="8 Sesiones en vivo guiadas por expertos"
+                            data-en="8 Live sessions guided by experts">8 Sesiones en vivo guiadas por expertos</span>
+                    </li>
+                    <li class="flex items-center gap-3 text-brand-800 font-medium">
+                        <div class="w-2 h-2 rounded-full bg-accent"></div>
+                        <span data-es="Material de trabajo en formato PDF (Workbooks)" data-en="PDF Workbooks">Material
+                            de trabajo en formato PDF (Workbooks)</span>
+                    </li>
+                    <li class="flex items-center gap-3 text-brand-800 font-medium">
+                        <div class="w-2 h-2 rounded-full bg-accent"></div>
+                        <span data-es="Acceso a comunidad privada moderada"
+                            data-en="Access to moderated private community">Acceso a comunidad privada moderada</span>
+                    </li>
+                    <li class="flex items-center gap-3 text-brand-800 font-medium">
+                        <div class="w-2 h-2 rounded-full bg-accent"></div>
+                        <span data-es="Soporte y acompañamiento continuo"
+                            data-en="Continuous support and guidance">Soporte y acompañamiento continuo</span>
+                    </li>
+                </ul>
+                <a href="#"
+                    class="block w-full text-center bg-brand-900 text-white py-4 rounded-lg font-medium hover:bg-brand-800 transition">
+                    <span data-es="Asegurar mi lugar" data-en="Secure my spot">Asegurar mi lugar</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white border-t border-brand-100">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h2 class="text-3xl lg:text-4xl font-serif font-bold text-brand-900 mb-6"
+                data-es="Es momento de volver a vivir, honrando lo que amas."
+                data-en="It's time to live again, honoring what you love.">
+                Es momento de volver a vivir, honrando lo que amas.
+            </h2>
+            <p class="text-lg text-brand-500 mb-10"
+                data-es="El dolor exige ser sentido, pero el sufrimiento prolongado es opcional. Da el primer paso hacia una recuperación estructurada y profesional."
+                data-en="Pain demands to be felt, but prolonged suffering is optional. Take the first step towards structured and professional recovery.">
+                El dolor exige ser sentido, pero el sufrimiento prolongado es opcional. Da el primer paso hacia una
+                recuperación estructurada y profesional.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#"
+                    class="bg-brand-900 text-white px-8 py-4 rounded-lg font-medium text-center hover:bg-brand-800 transition shadow-lg">
+                    <span data-es="Inscribirme al Programa" data-en="Enroll in the Program">Inscribirme al
+                        Programa</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-900 py-12 text-brand-500 text-sm border-t border-brand-800">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>
+                <span class="font-serif font-bold text-white text-lg block mb-1">Centro Transforma</span>
+                <span data-es="© 2026 Programa de Duelo - Método Renacer. Todos los derechos reservados."
+                    data-en="© 2026 Grief Program - Rebirth Method. All rights reserved.">
+                    © 2026 Programa de Duelo - Método Renacer. Todos los derechos reservados.
+                </span>
+            </div>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-white transition" data-es="Términos y Condiciones"
+                    data-en="Terms and Conditions">Términos y Condiciones</a>
+                <a href="#" class="hover:text-white transition" data-es="Política de Privacidad"
+                    data-en="Privacy Policy">Política de Privacidad</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function setLang(lang) {
+            // Update Text Elements
+            document.querySelectorAll('[data-en]').forEach(el => {
+                // Check if the element has data attributes for text (ignores images since we handle them separately below)
+                if (el.tagName.toLowerCase() !== 'img') {
+                    el.innerHTML = el.getAttribute(`data-${lang}`);
+                    el.classList.add('fade-in');
+                    setTimeout(() => el.classList.remove('fade-in'), 500);
+                }
+            });
+
+            // Update Image Sources
+            document.querySelectorAll('img[data-img-en]').forEach(img => {
+                img.src = img.getAttribute(`data-img-${lang}`);
+                img.classList.add('fade-in');
+                setTimeout(() => img.classList.remove('fade-in'), 500);
+            });
+
+            // Update Toggle Button Styles
+            const btnEs = document.getElementById('btn-es');
+            const btnEn = document.getElementById('btn-en');
+
+            if (lang === 'es') {
+                btnEs.className = 'px-3 py-1 rounded-md bg-white shadow-sm transition-all text-brand-900';
+                btnEn.className = 'px-3 py-1 rounded-md text-brand-500 hover:text-brand-900 transition-all bg-transparent shadow-none';
+                document.documentElement.lang = 'es';
+            } else {
+                btnEn.className = 'px-3 py-1 rounded-md bg-white shadow-sm transition-all text-brand-900';
+                btnEs.className = 'px-3 py-1 rounded-md text-brand-500 hover:text-brand-900 transition-all bg-transparent shadow-none';
+                document.documentElement.lang = 'en';
+            }
+        }
+    </script>
+</body>
+
+</html>
